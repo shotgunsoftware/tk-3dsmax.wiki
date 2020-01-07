@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.0
+**2020-Jan-7**
+
+Switches to the pymxs API for the integration with 3ds Max. This new engine supports 3ds Max 2017 and up.
+
+*Details*:
+
+``MaxPlus`` will be deprecated in the coming months, so the Shotgun engine for it will now be using ``pymxs``. A migration guide exists for clients that are using the ``tk-3dsmaxplus`` engine and want to migrate to ``tk-3dsmax``. It can be found at the ``tk-3dsmax`` engine's [documentation page](https://developer.shotgunsoftware.com/tk-3dsmax).
+
 # v0.3.9
 **2016-Feb-23**
 
