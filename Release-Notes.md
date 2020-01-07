@@ -10,7 +10,7 @@ Switches to the pymxs API for the integration with 3ds Max. This new engine supp
 
 *Details*:
 
-``MaxPlus`` will be deprecated in the coming months, so the Shotgun engine for it will now be using ``pymxs``. A migration guide exists for clients that are using the ``tk-3dsmaxplus`` engine and want to migrate to ``tk-3dsmax``. It can be found at the ``tk-3dsmax`` engine's [documentation page](https://developer.shotgunsoftware.com/tk-3dsmax).
+A migration guide exists for clients that are using the ``tk-3dsmaxplus`` engine and want to migrate to ``tk-3dsmax``. It can be found at the ``tk-3dsmax`` engine's [documentation page](https://developer.shotgunsoftware.com/tk-3dsmax).
 
 # v0.3.9
 **2016-Feb-23**
