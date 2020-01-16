@@ -3,18 +3,8 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.0.1
-**2020-Jan-10**
-
-Updated requires core version in info.yml
-
-*Details:*
-
-Updated requires core version in info.yml to workaround a bug in some releases of PySide2 v5.12.x that resulted in our integrations failing to initialize. The workaround does not cause any change in behavior, so should be entirely transparent to users.
-
-
-# v1.0.0
-**2020-Jan-7**
+# v1.0.2
+**2020-Jan-16**
 
 Switches to the pymxs API for the integration with 3ds Max. This new engine supports 3ds Max 2017 and up.
 
