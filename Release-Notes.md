@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.1
+**2020-Jan-29**
+
+Implements the hook for tk-multi-setframerange.
+
+**Details:**
+
+Contrary to other engines, but like `tk-aftereffects`, the hooks for `tk-3dsmax` are distributed with the engine instead of the `tk-multi-setframerange` application. Therefore, you need to specify the location of the hook inside your configuration file. You can find an example [here](https://github.com/shotgunsoftware/tk-config-basic/blob/87b80bb4308ba673f2371402da7c5c766d835f63/env/includes/3dsmax/apps.yml#L96) based on [tk-config-basic](https://github.com/shotgunsoftware/tk-config-basic).
+
 # v1.1.0
 **2020-Jan-22**
 
