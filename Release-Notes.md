@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.2
+**2020-Feb-12**
+
+Updates the loader and Shotgun panel hooks to be compatible with Python 3.
+
 # v1.1.1
 **2020-Jan-29**
 
