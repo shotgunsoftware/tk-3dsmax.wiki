@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.3
+**2020-Mar-11**
+
+Fixes bugs with the way toolkit panels behave when closed. 
+
+**Details:**
+
+The widget inside the panel will now close properly instead of being hidden. Previously "Reload Engine and Apps" would not work correctly.  
+
+
 # v1.1.2
 **2020-Feb-12**
 
