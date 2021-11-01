@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.1
+**2021-Oct-29**
+
+Fixed a bug in the toolkit integration for latest version of 3dsMax 2022.2
+
+*Details*:
+
+The toolkit integration for 3dsMax 2022.2 version works properly now, previously the PYTHONPATH variable was ignored and the bootstrap file of the engine could not import sgtk.
+
 # v1.2.0
 **2021-Jul-28**
 
