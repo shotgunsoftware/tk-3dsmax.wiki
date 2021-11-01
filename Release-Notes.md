@@ -8,7 +8,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 Fixed a bug in the toolkit integration for latest version of 3dsMax 2022.2
 
-*Details*:
+**Details:**
 
 The toolkit integration for 3dsMax 2022.2 version works properly now, previously the PYTHONPATH variable was ignored and the bootstrap file of the engine could not import sgtk.
 
