@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.4
+**2022-Mar-30**
+
+Official support for 3ds Max 2023
+
 # v1.2.3
 **2022-Mar-28**
 
